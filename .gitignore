@@ -7,3 +7,5 @@ reports/figures/*.png
 models/*.pkl
 models/*.keras
 
+
+.ipynb_checkpoints/
